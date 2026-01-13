@@ -2,7 +2,8 @@
 setuptools!=74.0.0
 cffi>=1.14; platform_python_implementation != 'PyPy' and python_version == '3.8'
 cffi>=2.0.0; platform_python_implementation != 'PyPy' and python_version >= '3.9'
-maturin>=1,<2
+maturin>=1.10.1,<2
+xbuild
 
 # Must be kept sync with build-system.requires at vectors/pyproject.toml
 uv_build>=0.7.19,<0.10.0
